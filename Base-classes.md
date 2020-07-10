@@ -1,18 +1,18 @@
 # Base classes
 
 ### MGEngine::uint
-`
-//Example
+Behind the scenes:
 
+`
 typedef unsigned int uint
 `
 
 What _uint_ means is that the value of the integer cannot be negative. If a function requires an _uint_, that means that the argument cannot be a negative number
 
 ### MGEngine::Color
-`
-//Example
+Exaple:
 
+`
 MGEngine::uint C = MGEngine::Color::Red;
 `
 
