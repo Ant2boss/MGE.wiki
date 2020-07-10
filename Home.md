@@ -2,6 +2,22 @@
 
 MGEngine is a console addon. Its job is to improve the functionality of the console in a simple, fun way
 
-### MGEngine::Canvas
-The backbone of the operation, the Canvas is tasked with displaying your text, your colors, and it's even tasked with acting as a very simple graphics engine.
-If you are looking for a way to make your consoles text more colorfull, or for the ability to place your text anywhere on the screen the MGEngine::Canvas might just be what you are looking for
+In this Wiki you will find example code and Information about all of the features the MGEngine has to offer
+
+### MGE::BaseClasses
+-> This site will have detailed descriptions regarding the base classes
+
+### MGE::Canvas
+-> This site explains how to use the Canvas, its posibilities and limitations
+
+### MGE::Shapes
+-> This site features an intro to the MGEngines graphical capabilities
+
+### MGE::GUI_Button
+-> This site explains how to get the mouse position, and how to use the GUI buttons
+
+### MGE::Sprite
+-> A special container for carrying "images" for the grapical engine
+
+### MGE::Animation
+-> A special container for carrying and displaying animations
