@@ -4,7 +4,7 @@ MGEngine is a console addon. Its job is to improve the functionality of the cons
 
 In this Wiki you will find example code and Information about all of the features the MGEngine has to offer
 
-### MGE::BaseClasses
+### 
 -> This site will have detailed descriptions regarding the base classes
 
 ### MGE::Canvas
