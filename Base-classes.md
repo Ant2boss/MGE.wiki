@@ -1,4 +1,4 @@
-# Base classes
+# **Base classes**
 
 ## MGEngine::uint
 Behind the scenes:
