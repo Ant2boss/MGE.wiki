@@ -1,8 +1,7 @@
 # Welcome to the MGE wiki!
 
-In here you will find links to all the documentation I have created, alongisde a few tutorials to help you grasp the basics of the MGEngine.
-(Even though the basics are all the MGEngine has to offer)
+MGEngine is a console addon. Its job is to improve the functionality of the console in a simple, fun way
 
-### Instalation guide
-Step 1:
-Download the contents of the repository
+### MGEngine::Canvas
+The backbone of the operation, the Canvas is tasked with displaying your text, your colors, and it's even tasked with acting as a very simple graphics engine.
+If you are looking for a way to make your consoles text more colorfull, or for the ability to place your text anywhere on the screen the MGEngine::Canvas might just be what you are looking for
