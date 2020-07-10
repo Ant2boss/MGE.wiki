@@ -2,6 +2,7 @@
 
 ### MGEngine::uint
 `
+//Example
 typedef unsigned int uint
 `
 
@@ -9,6 +10,7 @@ What _uint_ means is that the value of the integer cannot be negative. If a func
 
 ### MGEngine::Color
 `
+//Example
 MGEngine::uint C = MGEngine::Color::Red;
 `
 
