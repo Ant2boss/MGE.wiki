@@ -56,3 +56,25 @@ As far as _Point2_ goes I have humbly provied you with 2 typedefs, that I have u
 `typedef Point2<double> Point2d;`
 
 Point2i is type int, which means that both X and Y are integers, this one is used in almost all other classes to represent size and positions
+
+## MGEngine::Domain
+A Point2 simply holds information regarding a position. However, a domain holds information about a regions information. It consist of the following elements:
+
+`MGEngine::Point2i Position;`
+
+`MGEngine::Point2i Size;`
+
+All of the elemnts that contain a position and size are able to create domains. Domains are handy for colision detection, and I have just the thing for that:
+
+`bool MGEngine::DoDomainsOverlap(const MGEngine::Domain, const MGEngine::Domain);` -> This function will return if two domains are on top of one another
+
+## MGEngine::Timer
+A class which just uses the std::chrono library behind the scenes to meassure time
+
+`void StartTimer();` -> Start/resets the timer
+
+`double GetElapsed_seconds();`
+
+`double GetElapsed_miliseconds();`
+
+`double GetElapsed_microseconds();`
