@@ -21,3 +21,6 @@ In this Wiki you will find example code and Information about all of the feature
 
 ### MGE::Animation
 -> A special container for carrying and displaying animations
+
+###Changelog
+Interested in how the MGEngine has evolved over time, this place is for you!
