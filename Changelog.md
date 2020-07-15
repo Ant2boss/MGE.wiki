@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.0]
+Fixed a whole load of bugs with domains (almost nothing worked properly, lol)
+
+Made it so you can set shape region, meaning a shepe will generate in the given region
+
+Fixed names with button list (again)
+
+Made it so colors don't do dumb
+
+And a few more quality of life features
+
 ## [1.0.3]
 Found and fixed a bug when reading user input with the >> operator on MGEngine::Canvas
 
