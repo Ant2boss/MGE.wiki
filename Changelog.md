@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.1.1]
+Fixed GUI_Button, GetDomain() was working incorrectly
+
 ## [1.1.0]
 Fixed a whole load of bugs with domains (almost nothing worked properly, lol)
 
